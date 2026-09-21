@@ -133,23 +133,6 @@ export default function InsightsPage() {
             alignItems: 'center',
           }}
         >
-          <div
-            style={{
-              width: 60,
-              height: 60,
-              borderRadius: '50%',
-              backgroundColor: '#FFF7ED',
-              border: '1px solid #FFEDD5',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              fontSize: 26,
-              color: '#F97316',
-              marginBottom: 18,
-            }}
-          >
-            📊
-          </div>
           <h2 style={{ fontSize: 18, fontWeight: 700, color: '#111827', margin: '0 0 8px' }}>
             No custom visuals pinned yet
           </h2>
